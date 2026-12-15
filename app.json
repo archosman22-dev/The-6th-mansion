@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "The 6th - Mansion Hunt",
+    "slug": "the-6th-mansion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {"package":"com.archosman22.the6thmansion","versionCode":1},
+    "splash": {"backgroundColor":"#11100F"}
+  }
+}
